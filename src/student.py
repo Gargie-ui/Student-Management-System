@@ -7,6 +7,9 @@ def add_student(roll_no, name, branch, year):
     if roll_no in students:
         print("Student with roll no", roll_no, "already exists.")
         return
+    if year not in (1, 2, 3, 4):
+        print("Year must be between 1 and 4.")
+        return
     students[roll_no] = {"name": name, "branch": branch, "year": year}
     print("Added:", name)
 
