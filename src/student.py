@@ -40,3 +40,7 @@ def delete_student(roll_no):
         print("Deleted roll no", roll_no)
     else:
         print("No student with roll no", roll_no)
+
+def register_student(roll_no, name, branch, year):
+    add_student(roll_no, name, branch, year)
+    print("Registration complete for", name)
