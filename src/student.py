@@ -43,4 +43,4 @@ def delete_student(roll_no):
 
 def register_student(roll_no, name, branch, year):
     add_student(roll_no, name, branch, year)
-    print("Registration complete for", name)
+    print("Student successfully registered:", name)
